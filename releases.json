@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T06:55:36.473965+00:00",
+  "updatedAt": "2026-12-01T09:15:28.743471+00:00",
   "releases": [
+    {
+      "id": 464519954,
+      "tag_name": "apk-beta-1.0.21",
+      "name": "1.0.21",
+      "body": "UNISKY Home 1.0.21 测试版更新内容\n\n- 首页地图支持点按进入定位详情、双指缩放。缩放时可避免误触下拉刷新，点按地图以外的位置可收起轨迹控件。\n- 减少项圈状态的重复查询，删除训练录音时只发送一次删除指令。\n- 更新 Android 蓝牙扫描权限声明，标明蓝牙扫描结果不用于推断位置。\n\n<!-- fibocom-upload:63af0039-55e1-406e-9d8c-8559c70d3579 sha256:a14a7dce695abf612693c6116d8a4a73b9bc2eb6afe8b4e4219ff79c77d9338d -->",
+      "prerelease": true,
+      "draft": false,
+      "published_at": "2026-12-01T09:15:23Z",
+      "html_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/tag/apk-beta-1.0.21",
+      "assets": [
+        {
+          "id": 816636883,
+          "name": "apk-beta-1.0.21.apk",
+          "state": "uploaded",
+          "size": 175943129,
+          "browser_download_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/download/apk-beta-1.0.21/apk-beta-1.0.21.apk",
+          "digest": "sha256:a14a7dce695abf612693c6116d8a4a73b9bc2eb6afe8b4e4219ff79c77d9338d"
+        }
+      ]
+    },
     {
       "id": 464385683,
       "tag_name": "apk-beta-1.0.20",
