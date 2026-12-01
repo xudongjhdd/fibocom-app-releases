@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-26T10:21:50.692163+00:00",
+  "updatedAt": "2026-12-01T06:55:36.473965+00:00",
   "releases": [
+    {
+      "id": 464385683,
+      "tag_name": "apk-beta-1.0.20",
+      "name": "1.0.20",
+      "body": "UNISKY Home 1.0.20 测试版更新内容\n\n- 优化项圈换绑、手机蓝牙配对和重连流程，修复训练器配对后状态未及时更新的问题。\n- 修复地图缩放时宠物标记闪烁、进入定位详情时头像偶尔缺失的问题。围栏地址搜索优先参考当前围栏中心。\n- 寻宠启动时显示等待项圈响应的状态，并优化寻宠结束提示。\n- 虚拟遥控器开关按家庭保存，训练声音列表与项圈同步。\n- 更新应用图标和启动页，固件更新说明支持上下滚动。\n",
+      "prerelease": true,
+      "draft": false,
+      "published_at": "2026-12-01T06:55:29Z",
+      "html_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/tag/apk-beta-1.0.20",
+      "assets": [
+        {
+          "id": 816174734,
+          "name": "apk-beta-1.0.20.apk",
+          "state": "uploaded",
+          "size": 175939397,
+          "browser_download_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/download/apk-beta-1.0.20/apk-beta-1.0.20.apk",
+          "digest": "sha256:682a5f8e08a377fd247b143ae322cee5b10a190abe6d176367c1d50cd6d33594"
+        }
+      ]
+    },
     {
       "id": 459250032,
       "tag_name": "apk-beta-1.0.19",
