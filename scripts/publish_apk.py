@@ -122,8 +122,10 @@ class GitHub(API):
         if release and marker not in (release.get('body') or ''):
             raise ValueError('Version already belongs to another release')
         if not release:
+            version = job['version']
+            title = version.removeprefix('cn.') + '（中国大陆版）' if version.startswith('cn.') else version
             release = self.request('POST', self.root + '/releases', {
-                'tag_name': tag, 'target_commitish': 'main', 'name': job['version'],
+                'tag_name': tag, 'target_commitish': 'main', 'name': title,
                 'body': job['description'] + '\n\n' + marker, 'draft': True,
                 'prerelease': job['channel'] == 'beta'})
         assets = self.request('GET', f"{self.root}/releases/{release['id']}/assets?per_page=100")
