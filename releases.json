@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T09:15:28.743471+00:00",
+  "updatedAt": "2026-12-02T06:45:22.634964+00:00",
   "releases": [
+    {
+      "id": 465913629,
+      "tag_name": "apk-beta-cn.1.0.21",
+      "name": "1.0.21（中国大陆版）",
+      "body": "天宇 1.0.21 中国大陆测试版\n- 账号使用中国大陆区号（+86），地图与外部导航使用百度地图。\n- 修复冷启动时首页地图未居中到宠物位置的问题，优化围栏绘制手势引导。\n- 修复切换宠物时列表偶尔全部显示默认头像的问题。\n\n<!-- fibocom-upload:35285139-44e1-4ee1-b5e1-326a08bad597 sha256:7a5066ac2b934fb8afd52d78984185f0c7089868c1058d5320b0d66a149a5f0e -->",
+      "prerelease": true,
+      "draft": false,
+      "published_at": "2026-12-02T06:45:18Z",
+      "html_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/tag/apk-beta-cn.1.0.21",
+      "assets": [
+        {
+          "id": 820993565,
+          "name": "apk-beta-cn.1.0.21.apk",
+          "state": "uploaded",
+          "size": 176534493,
+          "browser_download_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/download/apk-beta-cn.1.0.21/apk-beta-cn.1.0.21.apk",
+          "digest": "sha256:7a5066ac2b934fb8afd52d78984185f0c7089868c1058d5320b0d66a149a5f0e"
+        }
+      ]
+    },
     {
       "id": 464519954,
       "tag_name": "apk-beta-1.0.21",
