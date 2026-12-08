@@ -1,7 +1,47 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T06:45:22.634964+00:00",
+  "updatedAt": "2026-12-08T06:36:40.350717+00:00",
   "releases": [
+    {
+      "id": 473327094,
+      "tag_name": "apk-beta-1.0.22",
+      "name": "1.0.22",
+      "body": "UNISKY Home 1.0.22 美区测试版\n\n- 新增围栏时默认定位到宠物，编辑时可快速切换到手机、宠物或全部围栏。\n- 寻宠时实时刷新距离和步行路线，靠近宠物时显示附近提示。\n- 修复训练页宠物名称过长挤占按钮，以及返回后无法重新打开声音列表的问题。\n- 找回账号时支持扫码填写设备 SN。\n",
+      "prerelease": true,
+      "draft": false,
+      "published_at": "2026-12-08T06:36:36Z",
+      "html_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/tag/apk-beta-1.0.22",
+      "assets": [
+        {
+          "id": 849115244,
+          "name": "apk-beta-1.0.22.apk",
+          "state": "uploaded",
+          "size": 155548245,
+          "browser_download_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/download/apk-beta-1.0.22/apk-beta-1.0.22.apk",
+          "digest": "sha256:78f119cbd9db0fd85d81df17e15a8922fc4c36a505b7684cb9517e85dfbceba9"
+        }
+      ]
+    },
+    {
+      "id": 473327038,
+      "tag_name": "apk-beta-cn.1.0.22",
+      "name": "1.0.22（中国大陆版）",
+      "body": "天宇 1.0.22 中国大陆测试版\n\n- 新增围栏时默认定位到宠物，编辑时可快速切换到手机、宠物或全部围栏。\n- 寻宠时实时刷新距离和步行路线，靠近宠物时显示附近提示。\n- 修复训练页宠物名称过长挤占按钮，以及返回后无法重新打开声音列表的问题。\n- 找回账号时支持扫码填写设备 SN。\n",
+      "prerelease": true,
+      "draft": false,
+      "published_at": "2026-12-08T06:36:32Z",
+      "html_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/tag/apk-beta-cn.1.0.22",
+      "assets": [
+        {
+          "id": 849115067,
+          "name": "apk-beta-cn.1.0.22.apk",
+          "state": "uploaded",
+          "size": 177197064,
+          "browser_download_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/download/apk-beta-cn.1.0.22/apk-beta-cn.1.0.22.apk",
+          "digest": "sha256:d0ccac52bc5c4f659b64e7c03e7853b8a15e7ae818d7512305a9243d3ef36356"
+        }
+      ]
+    },
     {
       "id": 465913629,
       "tag_name": "apk-beta-cn.1.0.21",
