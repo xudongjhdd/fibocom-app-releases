@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T10:27:39.589428+00:00",
+  "updatedAt": "2026-12-11T10:35:51.628315+00:00",
   "releases": [
+    {
+      "id": 478020533,
+      "tag_name": "apk-beta-cn.1.0.24",
+      "name": "1.0.24（中国大陆版）",
+      "body": "遛狗模式优化\n\n<!-- fibocom-upload:8800c349-118c-4ee7-906d-c75d3e04a746 sha256:586f8208e545ef3e73a7df8605d0b6363f4d33076b0081cd2f2dd7885e82343c -->",
+      "prerelease": true,
+      "draft": false,
+      "published_at": "2026-12-11T10:35:46Z",
+      "html_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/tag/apk-beta-cn.1.0.24",
+      "assets": [
+        {
+          "id": 864900022,
+          "name": "apk-beta-cn.1.0.24.apk",
+          "state": "uploaded",
+          "size": 181413601,
+          "browser_download_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/download/apk-beta-cn.1.0.24/apk-beta-cn.1.0.24.apk",
+          "digest": "sha256:586f8208e545ef3e73a7df8605d0b6363f4d33076b0081cd2f2dd7885e82343c"
+        }
+      ]
+    },
     {
       "id": 478011932,
       "tag_name": "apk-beta-1.0.24",
