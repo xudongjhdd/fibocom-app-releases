@@ -1,7 +1,47 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T06:36:40.350717+00:00",
+  "updatedAt": "2026-12-11T04:05:33.766923+00:00",
   "releases": [
+    {
+      "id": 477656893,
+      "tag_name": "apk-beta-1.0.23",
+      "name": "1.0.23",
+      "body": "UNISKY Home 1.0.23 美区测试版\n- 遛狗轨迹改用设备上报的历史定位，更新了地图上的遛狗标记。\n- 训练页显示训练器的配对和连接状态，首次使用引导精简为两步。\n- 新增锁屏训练遥控小组件，支持长按发送指令。\n- 修复蓝牙读取异常导致设备绑定超时的问题，优化固件升级按钮和退出操作。\n",
+      "prerelease": true,
+      "draft": false,
+      "published_at": "2026-12-11T04:05:27Z",
+      "html_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/tag/apk-beta-1.0.23",
+      "assets": [
+        {
+          "id": 863629867,
+          "name": "apk-beta-1.0.23.apk",
+          "state": "uploaded",
+          "size": 155750953,
+          "browser_download_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/download/apk-beta-1.0.23/apk-beta-1.0.23.apk",
+          "digest": "sha256:b2aaac4d5939a9d3e77e67d025d4733e780cf1e666d47d5da454e47998e13652"
+        }
+      ]
+    },
+    {
+      "id": 477656266,
+      "tag_name": "apk-beta-cn.1.0.23",
+      "name": "1.0.23（中国大陆版）",
+      "body": "天宇 1.0.23 中国大陆测试版\n- 遛狗轨迹改用设备上报的历史定位，更新了地图上的遛狗标记。\n- 训练页显示训练器的配对和连接状态，首次使用引导精简为两步。\n- 新增锁屏训练遥控小组件，支持长按发送指令。\n- 修复蓝牙读取异常导致设备绑定超时的问题，优化固件升级按钮和退出操作。\n",
+      "prerelease": true,
+      "draft": false,
+      "published_at": "2026-12-11T04:05:23Z",
+      "html_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/tag/apk-beta-cn.1.0.23",
+      "assets": [
+        {
+          "id": 863627004,
+          "name": "apk-beta-cn.1.0.23.apk",
+          "state": "uploaded",
+          "size": 177399496,
+          "browser_download_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/download/apk-beta-cn.1.0.23/apk-beta-cn.1.0.23.apk",
+          "digest": "sha256:65dd201675d405b50c3a37c505ee3eab5db071e4d10dd331d74c7f87ac27f55e"
+        }
+      ]
+    },
     {
       "id": 473327094,
       "tag_name": "apk-beta-1.0.22",
