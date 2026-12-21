@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T04:10:34.425769+00:00",
+  "updatedAt": "2026-12-21T09:45:34.436029+00:00",
   "releases": [
+    {
+      "id": 490984571,
+      "tag_name": "apk-beta-cn.1.0.26",
+      "name": "1.0.26（中国大陆版）",
+      "body": "天宇 1.0.26 中国大陆版 · CN Debug（高德地图）\n- 首页和定位详情页新增蓝牙连接状态图标。重新打开蓝牙后，应用会自动尝试重连项圈。\n- 定位前检查手机定位开关，满足定位条件后再启动寻宠。围栏编辑页新增比例尺和绘制上限提示。\n- 绑定时会提示已绑定项圈所在的家庭。若项圈已绑定其他账号，会立即提示并停止等待。\n- 每个家庭固定展示最近三条消息，优化已读状态与未读红点同步。\n\n<!-- fibocom-upload:bc7579c8-7042-43ce-8864-048195a88fa9 sha256:33779584296cb9fab3677ca6aaf7e96aded6d10fb2c250dff9c79494bec37d3e -->",
+      "prerelease": true,
+      "draft": false,
+      "published_at": "2026-12-21T09:45:31Z",
+      "html_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/tag/apk-beta-cn.1.0.26",
+      "assets": [
+        {
+          "id": 915098120,
+          "name": "apk-beta-cn.1.0.26.apk",
+          "state": "uploaded",
+          "size": 274690196,
+          "browser_download_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/download/apk-beta-cn.1.0.26/apk-beta-cn.1.0.26.apk",
+          "digest": "sha256:33779584296cb9fab3677ca6aaf7e96aded6d10fb2c250dff9c79494bec37d3e"
+        }
+      ]
+    },
     {
       "id": 487380401,
       "tag_name": "apk-beta-1.0.25",
