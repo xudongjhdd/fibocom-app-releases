@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T01:39:58.680294+00:00",
+  "updatedAt": "2026-12-24T01:42:44.966277+00:00",
   "releases": [
+    {
+      "id": 495485651,
+      "tag_name": "apk-beta-1.0.27",
+      "name": "1.0.27",
+      "body": "UNISKY Home 1.0.27 美版 · US Debug（Google 地图）\n- 活动页和训练页支持下拉刷新。点击未配对的训练器图片可进入配对引导。\n- 修复快速连续调整训练器档位时设置未保存的问题，优化电量和连接状态显示。\n- 固件升级前增加本地签名校验，修复升级成功后重复提示的问题。\n- 优化家庭告警预览和未读红点同步，修复空围栏区域地图居中问题。\n\n<!-- fibocom-upload:2ac043f5-c7bb-4c25-8937-33a359504eb8 sha256:ab8d9772325eb3e2e86d014fb06b64f03dceabe63b6fe0bf885cd39f97480f94 -->",
+      "prerelease": true,
+      "draft": false,
+      "published_at": "2026-12-24T01:42:41Z",
+      "html_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/tag/apk-beta-1.0.27",
+      "assets": [
+        {
+          "id": 931651859,
+          "name": "apk-beta-1.0.27.apk",
+          "state": "uploaded",
+          "size": 205544874,
+          "browser_download_url": "https://github.com/xudongjhdd/fibocom-app-releases/releases/download/apk-beta-1.0.27/apk-beta-1.0.27.apk",
+          "digest": "sha256:ab8d9772325eb3e2e86d014fb06b64f03dceabe63b6fe0bf885cd39f97480f94"
+        }
+      ]
+    },
     {
       "id": 495483612,
       "tag_name": "apk-beta-cn.1.0.27",
